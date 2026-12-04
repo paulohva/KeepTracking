@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Keep Tracking
+## Notes: Keeps the tracking you choose (Find Herbs, Find Minerals...) on: turned back on whenever it goes off, as when you die. /ktr to choose.
+## Notes-ptBR: Mantém ligado o rastreamento que você escolher (Encontrar Ervas, Encontrar Minerais...): religa sempre que desligar, como ao morrer. /ktr para escolher.
+## Author: zul_moletom
+## Version: @project-version@
+## X-License: MIT
+## X-Website: https://github.com/paulohva/KeepTracking
+## X-Curse-Project-ID: 1852187
+## Category: Map & Minimap
+## SavedVariables: KeepTrackingDB
+## SavedVariablesPerCharacter: KeepTrackingCharDB
+## IconTexture: Interface\AddOns\KeepTracking\Media\Icon
+
+Core.lua
