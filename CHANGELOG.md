@@ -2,6 +2,10 @@
 
 All notable changes to Keep Tracking are listed here.
 
+## 1.0.1
+
+- New art for the icon in the AddOns list and the portrait of the `/ktr` window.
+
 ## 1.0.0
 
 - First release: keeps the tracking you choose (Find Herbs, Find Minerals, a hunter's tracks...)
