@@ -7,7 +7,8 @@
 ## X-License: MIT
 ## X-Website: https://github.com/paulohva/KeepTracking
 ## X-Curse-Project-ID: 1852187
-## Category: Map & Minimap
+## Category: Zul's Toolkit
+## OptionalDeps: ZulsToolkit
 ## SavedVariables: KeepTrackingDB
 ## SavedVariablesPerCharacter: KeepTrackingCharDB
 ## IconTexture: Interface\AddOns\KeepTracking\Media\Icon

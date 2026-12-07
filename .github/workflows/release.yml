@@ -62,6 +62,7 @@ jobs:
 
       # As uploaded by hand: display name "Keep Tracking X.Y.Z", the game version from the
       # .toc's Interface (16001 -> 1.60.1, WoW Forever), release type Release, the notes in markdown.
+      # Zul's Toolkit goes with it as an optional dependency (the set this addon belongs to).
       - name: Upload to CurseForge
         if: steps.version.outputs.skip != 'true'
         env:
@@ -85,8 +86,9 @@ jobs:
           fi
           metadata=$(jq -n --rawfile changelog "$RUNNER_TEMP/notes.md" --arg name "Keep Tracking $VERSION" \
             --argjson ids "$ids" \
-            '{changelog: $changelog, changelogType: "markdown", displayName: $name, gameVersions: $ids, releaseType: "release"}')
-          echo "$metadata" | jq '{displayName, gameVersions, releaseType}'
+            '{changelog: $changelog, changelogType: "markdown", displayName: $name, gameVersions: $ids, releaseType: "release",
+              relations: {projects: [{slug: "zuls-toolkit", type: "optionalDependency"}]}}')
+          echo "$metadata" | jq '{displayName, gameVersions, releaseType, relations}'
           curl -sS --fail-with-body -H "X-Api-Token: $CF_API_KEY" \
             --form-string "metadata=$metadata" \
             -F "file=@.release/KeepTracking-v$VERSION.zip" \

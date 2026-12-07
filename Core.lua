@@ -478,7 +478,18 @@ local optionsCategory
 
 local function BuildOptions()
 	if not (Settings and Settings.RegisterVerticalLayoutCategory and Settings.RegisterProxySetting) then return end
-	local category = Settings.RegisterVerticalLayoutCategory("Keep Tracking")
+	local category
+	-- under Zul's Toolkit's options when it's installed (it loads first: OptionalDeps in the
+	-- .toc), on its own page otherwise; the addon never needs the toolkit
+	local parent, nested = ZulsToolkit_SettingsCategory, false
+	if parent and Settings.RegisterVerticalLayoutSubcategory then
+		local ok, sub, subLayout = pcall(Settings.RegisterVerticalLayoutSubcategory, parent, "Keep Tracking")
+		if ok and sub then
+			category = sub
+			nested = true
+		end
+	end
+	if not nested then category = Settings.RegisterVerticalLayoutCategory("Keep Tracking") end
 	optionsCategory = category
 	local varType = Settings.VarType and Settings.VarType.Boolean or "boolean"
 
@@ -495,7 +506,7 @@ local function BuildOptions()
 	Option("auto", L.autoName, L.autoTooltip, true)
 	Option("announce", L.announceName, L.announceTooltip, true)
 
-	Settings.RegisterAddOnCategory(category)
+	if not nested then Settings.RegisterAddOnCategory(category) end
 end
 
 -- the game's options panel is protected while fighting

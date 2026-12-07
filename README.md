@@ -1,5 +1,7 @@
 # Keep Tracking
 
+*Part of [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit), a set of small quality-of-life addons.*
+
 A small addon for **WoW: Forever**: keeps the tracking you choose always on. Whenever it goes off
 (you died, a loading screen...), it's turned back on as soon as you are alive and out of combat.
 Find Herbs, Find Minerals, Find Treasure, a hunter's Track Beasts: any tracking that comes from a
@@ -17,7 +19,8 @@ spell.
 
 ## Options
 
-`/ktr config` (or the gear in the `/ktr` window, or Options > AddOns > Keep Tracking):
+`/ktr config` (or the gear in the `/ktr` window, or Options > AddOns > Keep Tracking; with
+[Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit) installed, Options > AddOns > Zul's Toolkit > Keep Tracking):
 
 - **Turn it back on by itself** (on by default). Turned off, a button with the tracking's icon
   shows up instead, and one click on it turns the tracking back on. Right-click it to stop keeping
