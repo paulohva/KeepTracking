@@ -2,6 +2,14 @@
 
 All notable changes to Keep Tracking are listed here.
 
+## 1.0.2
+
+- Part of [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit), a set of small
+  quality-of-life addons: in the game's AddOns list it's now under "Zul's Toolkit", and on
+  CurseForge the toolkit shows up as an optional dependency. The addon works as before without it.
+- With Zul's Toolkit installed, the options page is under Options > AddOns > Zul's Toolkit.
+  Without it, it stays where it was.
+
 ## 1.0.1
 
 - New art for the icon in the AddOns list and the portrait of the `/ktr` window.
