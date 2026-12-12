@@ -8,6 +8,7 @@
 ## X-Website: https://github.com/paulohva/KeepTracking
 ## X-Curse-Project-ID: 1852187
 ## Category: Zul's Toolkit
+## Group: ZulsToolkit
 ## OptionalDeps: ZulsToolkit
 ## SavedVariables: KeepTrackingDB
 ## SavedVariablesPerCharacter: KeepTrackingCharDB
